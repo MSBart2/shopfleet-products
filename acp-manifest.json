@@ -1,0 +1,23 @@
+{
+  "name": "shopfleet-products",
+  "description": "Product catalog and inventory service (Go)",
+  "version": "1.0.0",
+  "role": "service",
+  "language": "go",
+  "build": {
+    "command": "go build -o products .",
+    "artifacts": ["products"]
+  },
+  "test": {
+    "command": "go test ./..."
+  },
+  "lint": {
+    "command": "golangci-lint run"
+  },
+  "dependencies": [
+    "shopfleet-shared"
+  ],
+  "dependents": [
+    "shopfleet-orders"
+  ]
+}
